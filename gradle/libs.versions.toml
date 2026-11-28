@@ -1,0 +1,22 @@
+[versions]
+agp = "9.1.1"
+kotlin = "2.3.20"
+billing = "9.1.0"
+coroutines = "1.10.2"
+serialization = "1.9.0"
+lifecycle = "2.9.4"
+junit = "4.13.2"
+mavenPublish = "0.36.0"
+
+[libraries]
+billing = { group = "com.android.billingclient", name = "billing", version.ref = "billing" }
+coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutines" }
+serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "serialization" }
+lifecycle-process = { group = "androidx.lifecycle", name = "lifecycle-process", version.ref = "lifecycle" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+
+[plugins]
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "mavenPublish" }
