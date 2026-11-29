@@ -122,7 +122,7 @@ Then bump `VERSION_NAME` and run `./gradlew :horsekit:publishAndReleaseToMavenCe
 
 Questions, bugs and feature requests: open an issue here, or write to
 [info@horserevenue.app](mailto:info@horserevenue.app). The iOS SDK is
-[HorseRevenue/HorseKit](https://github.com/HorseRevenue/HorseKit).
+[HorseRevenue/horsekit-ios](https://github.com/HorseRevenue/horsekit-ios).
 
 ## License
 
